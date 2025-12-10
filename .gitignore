@@ -1,0 +1,20 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.build/
+.packages
+.pub-cache/
+.pub/
+.idea/
+*.iml
+*.log
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/
+
+# Android
+android/.gradle/
+android/app/build/
+
+# Visual Studio Code
+.vscode/
